@@ -1,10 +1,14 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: I created a Bash script (day-01/permissions.sh) to demonstrate Linux file permissions. The script creates two files, secret.txt with 600 permissions (owner can read and write only) and shared.txt with 644 permissions (owner can read and write, while others can only read). It also displays file details using ls -l and prints their numeric permissions.
 
-What it printed: ...
+What it printed: -rw------- secret.txt
+-rw-r--r-- shared.txt
+secret.txt as a number: 600
+shared.txt as a number: 644
+You are logged in as: (jayasuriya)
 
-What I learned: ...
+What I learned: I learned how to check and manage Linux file permissions using ls -l and chmod. I also understood why using chmod 777 is dangerous because it gives everyone read, write, and execute permissions. This can expose confidential files, allow unauthorized modifications or deletion, and create security risks by allowing malicious code to be executed.
 
 ![output](output_day1.png)
 
