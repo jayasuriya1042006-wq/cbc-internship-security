@@ -1,10 +1,20 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: I created a Python script (day-03/headers.py) to check HTTP response headers using Flask's test client. The script displays the HTTP status, lists the response headers, and identifies missing security headers such as Content-Security-Policy, X-Frame-Options, and Strict-Transport-Security.
 
-What it printed: ...
+What it printed: Status: 200 OK
+  Content-Type: text/html; charset=utf-8
+  Content-Length: 136
+  Vary: Cookie
 
-What I learned: ...
+Missing security headers: 5
+  - Content-Security-Policy
+  - X-Frame-Options
+  - X-Content-Type-Options
+  - Strict-Transport-Security
+  - Referrer-Policy
+
+What I learned: I learned how HTTP communicates between clients and servers, how to inspect HTTP response headers, and why security headers are important for protecting web applications against attacks such as clickjacking, content injection, and data leakage
 
 ![output](output_day3.png)
 
