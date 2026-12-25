@@ -1,10 +1,16 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: I created a Python script (day-04/passwords.py) to demonstrate secure password storage using hashing and salting. The script uses PBKDF2 with SHA-256, random salts, and secure password verification to protect user passwords.
 
-What it printed: ...
 
-What I learned: ...
+
+What it printed: Stored value length: 97 characters
+Same password, different stored value: True
+Right password: True
+Wrong password: False
+Plain sha256 of 'password' (never store like this): 5e884898da280471...
+
+What I learned: I learned how password hashing and salting protect user credentials. I understood how PBKDF2 makes password guessing slower, why random salts generate different hashes for the same password, and how to verify passwords securely. I also learned why storing plain-text passwords or using simple SHA-256 hashing alone is unsafe.
 
 ![output](output_day4.png)
 
