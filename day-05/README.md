@@ -1,10 +1,13 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: I created a Python script (day-05/integrity.py) to monitor file integrity using SHA-256 hashing. The script generates fingerprints for files, saves their original hashes in a baseline JSON file, and detects whether files are modified, deleted, or newly created.
 
-What it printed: ...
+What it printed: Baseline saved for 3 files
+NEW      backdoor.sh
+CHANGED  config.txt
+DELETED  old.txt
 
-What I learned: ...
+What I learned: I learned how to monitor file integrity using SHA-256 hashing. I understood how to create and save a baseline of file fingerprints and compare it with current files to detect unauthorized modifications, newly created files, and deleted files. This technique helps identify suspicious activities and protect important system files.
 
 ![output](output_day5.png)
 
