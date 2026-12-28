@@ -1,10 +1,16 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: I created a Python script (day-06/owasp_map.py) to identify common web application security risks using the OWASP Top 10 (2021). The script visits different pages of the practice application and maps them to possible vulnerabilities such as SQL Injection, Cross-Site Scripting (XSS), Broken Access Control, and Security Misconfiguration.
 
-What it printed: ...
+What it printed: 200  /login          -> A03 Injection (SQL) and A07 Identification and authentication failures
+200  /search?q=pen   -> A03 Injection (XSS: input shown as HTML)
+200  /comments       -> A03 Injection (stored XSS)
+200  /admin          -> A01 Broken access control
+200  /               -> A05 Security misconfiguration (headers, debug)
 
-What I learned: ...
+Also in the code: A02 Cryptographic failures (plain passwords) and a secret key written in app.py.
+
+What I learned: I learned about the OWASP Top 10 web application security risks and how to identify potential vulnerabilities in web applications. I understood common attacks such as SQL Injection, XSS, and Broken Access Control, and why secure password storage and protecting secret keys are important for application security.
 
 ![output](output_day6.png)
 
