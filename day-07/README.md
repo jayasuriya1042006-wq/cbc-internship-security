@@ -1,10 +1,13 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built: I created a Python script to demonstrate SQL Injection and how to prevent it using parameterized SQL queries. The script tests normal login and malicious login attempts to understand how attackers can bypass authentication through unsafe SQL queries.
 
-What it printed: ...
+What it printed: Normal login, bad code : ('asha',)
+Attack, bad code       : ('admin',)  <- logged in as admin without the password!
+Attack, fixed code     : None
+Normal login, fixed    : ('asha',)
 
-What I learned: ...
+What I learned: I learned how SQL Injection attacks can bypass login authentication by manipulating SQL queries. I understood how unsafe query construction creates security vulnerabilities and how parameterized queries prevent malicious input from changing SQL commands. I also learned the importance of secure database queries in protecting user accounts and application data.
 
 ![output](output_day7.png)
 
