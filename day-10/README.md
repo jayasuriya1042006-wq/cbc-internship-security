@@ -1,10 +1,13 @@
 # Day 10: Secrets on GitHub
 
-What I built: ...
+What I built: I created a Python script (day-10/secret_scan.py) to scan Python files for accidentally exposed secrets and credentials. The script uses regular expressions to detect possible AWS access keys, private keys, passwords, API keys, and GitHub tokens.
 
-What it printed: ...
+What it printed: Password in code  day-10/demo/settings.py:2
+AWS access key    day-10/demo/settings.py:3
+Password in code  practice-app/app.py:8
+Findings: 3 | fix: move secrets to a .env file, add .env to .gitignore, rotate the key
 
-What I learned: ...
+What I learned: I learned how to detect hardcoded secrets in source code using Python and regular expressions. I understood why API keys, passwords, and private keys should not be stored directly in code. I also learned how to protect sensitive credentials using environment variables and tools like Gitleaks.
 
 ![output](output_day10.png)
 
